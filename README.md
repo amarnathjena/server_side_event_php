@@ -1,4 +1,6 @@
-This project is just for testing server side event push small project using only html, javascript and core php. 
+This project is just for testing server side event push small project using only html, javascript and core php.
+
+Note: EventSource is establish one way communication i.e. from server to client only.
 
 ## Purpose:
 
